@@ -1,4 +1,4 @@
-Bem vindo a SuasTarefas wiki!
+# Bem vindo a SuasTarefas wiki!
 
 [Diagrama de Caso de Uso](https://github.com/luizaliebl/SuasTarefas/wiki/Diagrama-de-Caso-de-Uso#diagrama-de-caso-de-uso)
 
