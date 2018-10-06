@@ -12,5 +12,7 @@
 * [Alterar Tarefa](https://github.com/luizaliebl/SuasTarefas/wiki/Detalhamento-dos-Casos-de-Uso#alterar-tarefa)
 * [Excluir Tarefa](https://github.com/luizaliebl/SuasTarefas/wiki/Detalhamento-dos-Casos-de-Uso#excluir-tarefa)
 
+[Telas da aplicação](https://github.com/luizaliebl/SuasTarefas/wiki/Telas#telas-da-aplica%C3%A7%C3%A3o)
+
 
 
